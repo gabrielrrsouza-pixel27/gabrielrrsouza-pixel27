@@ -1,18 +1,30 @@
-<img src="assets/capa.jpg" width="100%" alt="Gabriel Roberto Ribeiro de Souza — portfólio de desenvolvimento de software">
+# Gabriel Roberto Ribeiro de Souza
 
-Estudo Engenharia de Software e Desenvolvimento de Sistemas. Gosto de partir de uma pergunta concreta e acompanhar o caminho da resposta, da regra em código até a tela de quem usa.
+Sou de Rio Verde (GO), estudante de Engenharia de Software na UniRV, a caminho do 3º período, e técnico em Desenvolvimento de Sistemas pelo SENAI.<br>
+Construo APIs e serviços backend em Java para organizar regras de negócio e dados, como no AgroFlow.<br>
+Minha experiência com suporte técnico e atendimento a usuários me ensinou a investigar problemas pelo contexto de quem usa; busco minha primeira oportunidade em backend (estágio, trainee ou júnior).
 
-## Em destaque · AgroFlow
+## Projetos em destaque
 
-**Dois talhões cabem na mesma fazenda?** Essa foi a primeira pergunta do AgroFlow. Em uma fazenda de 500 hectares, talhões de 200 e 300 cabem exatamente. Se o segundo passar para 301, o cadastro precisa ser recusado. O exercício começou com um `if/else` em Java e hoje faz parte de uma aplicação que acompanha áreas, safras, estoque e custos por produtor.
+### [AgroFlow](https://github.com/gabrielrrsouza-pixel27/AgroFlow)
 
-| Para explorar | Onde começar |
-| :--- | :--- |
-| A regra que deu origem ao projeto | [Cálculo da área disponível em Java](https://github.com/gabrielrrsouza-pixel27/AgroFlow/blob/main/backend/src/main/java/com/agroflow/model/AreaAgricola.java) |
-| O caminho entre a tela e o banco | [Arquitetura com React, Spring Boot e PostgreSQL](https://github.com/gabrielrrsouza-pixel27/AgroFlow/blob/main/docs/arquitetura.md) |
-| A aplicação funcionando na sua máquina | [Executar o AgroFlow com Docker Compose](https://github.com/gabrielrrsouza-pixel27/AgroFlow#executar-localmente) |
+Uma aplicação de gestão agrícola para organizar fazendas, talhões, safras, despesas, colheitas e estoque. A API valida operações e separa os dados por produtor.
 
-## Outros projetos
+- **Decisão em código:** as mutações de um produtor adquirem um bloqueio no PostgreSQL antes de ler saldos, evitando que movimentações concorrentes validem o estoque contra o mesmo valor antigo.
+- [Como o bloqueio e as transações funcionam](https://github.com/gabrielrrsouza-pixel27/AgroFlow/blob/main/backend/src/main/java/com/agroflow/gestao/GestaoService.java)
+- [Como executar localmente e testar a API](https://github.com/gabrielrrsouza-pixel27/AgroFlow#executar-localmente)
 
-- **[Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis)** · Fundação de um assistente pessoal em Python. A primeira etapa reúne configuração tipada, logs que ocultam segredos e um ambiente local com PostgreSQL.
-- **[Página de psicopedagogia](https://github.com/gabrielrrsouza-pixel27/site_landing_page)** · Página em HTML que apresenta o trabalho de Vanessa Ribeiro e reúne serviços, valores e informações de atendimento.
+### [Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis)
+
+Projeto de assistente pessoal modular em fase de fundação. O código público já inclui configuração tipada e logs estruturados com redação de segredos; ainda não é um assistente completo pronto para uso.
+
+- [Configuração tipada com Pydantic Settings](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/config.py)
+- [Processamento dos logs estruturados](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/logging.py)
+
+## Tecnologias
+
+Java 21, Spring Boot, REST, JWT, PostgreSQL, Flyway, Docker Compose, React e TypeScript. Python 3.12+ é uma tecnologia que estudo e aplico na fundação do Jarvis.
+
+## Contato profissional
+
+[E-mail acadêmico](mailto:gabriel.r.r.souza@academico.unirv.edu.br) — endereço publicado no [`pyproject.toml` do Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/pyproject.toml).
