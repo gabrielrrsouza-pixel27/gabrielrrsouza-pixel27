@@ -1,30 +1,48 @@
-# Gabriel Roberto Ribeiro de Souza
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Gabriel Roberto Ribeiro de Souza — backend Java, APIs e regras de negócio">
+</p>
 
-Sou de Rio Verde (GO), estudante de Engenharia de Software na UniRV, a caminho do 3º período, e técnico em Desenvolvimento de Sistemas pelo SENAI.<br>
-Construo APIs e serviços backend em Java para organizar regras de negócio e dados, como no AgroFlow.<br>
-Minha experiência com suporte técnico e atendimento a usuários me ensinou a investigar problemas pelo contexto de quem usa; busco minha primeira oportunidade em backend (estágio, trainee ou júnior).
+<p align="center">
+  <a href="#sobre-mim">Sobre</a> ·
+  <a href="#projetos-em-destaque">Projetos</a> ·
+  <a href="#tecnologias">Tecnologias</a> ·
+  <a href="#contato">Contato</a>
+</p>
+
+## Sobre mim
+
+Sou de Rio Verde (GO), estudante de Engenharia de Software na UniRV, a caminho do 3º período, e técnico em Desenvolvimento de Sistemas pelo SENAI.
+
+Meu foco é backend Java: construo APIs para organizar regras de negócio e dados, como no AgroFlow. A experiência com suporte técnico e atendimento a usuários me ensinou a investigar o problema a partir de quem usa.
+
+Busco minha primeira oportunidade em desenvolvimento, com interesse em estágio, trainee ou posição júnior de backend.
+
+---
 
 ## Projetos em destaque
 
-### [AgroFlow](https://github.com/gabrielrrsouza-pixel27/AgroFlow)
+### 01 · [AgroFlow](https://github.com/gabrielrrsouza-pixel27/AgroFlow)
 
-Uma aplicação de gestão agrícola para organizar fazendas, talhões, safras, despesas, colheitas e estoque. A API valida operações e separa os dados por produtor.
+**Problema que resolve** — organiza fazendas, talhões, safras, despesas, colheitas e estoque para produtores e operadores agrícolas.
 
-- **Decisão em código:** as mutações de um produtor adquirem um bloqueio no PostgreSQL antes de ler saldos, evitando que movimentações concorrentes validem o estoque contra o mesmo valor antigo.
-- [Como o bloqueio e as transações funcionam](https://github.com/gabrielrrsouza-pixel27/AgroFlow/blob/main/backend/src/main/java/com/agroflow/gestao/GestaoService.java)
-- [Como executar localmente e testar a API](https://github.com/gabrielrrsouza-pixel27/AgroFlow#executar-localmente)
+**Decisão técnica** — as mutações de um produtor são serializadas no PostgreSQL antes da leitura de saldos. O `SELECT ... FOR UPDATE` evita que duas saídas concorrentes aprovem o estoque usando o mesmo saldo antigo.
 
-### [Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis)
+[Abrir o repositório](https://github.com/gabrielrrsouza-pixel27/AgroFlow) · [Ver a implementação do bloqueio](https://github.com/gabrielrrsouza-pixel27/AgroFlow/blob/main/backend/src/main/java/com/agroflow/gestao/GestaoService.java) · [Executar e testar](https://github.com/gabrielrrsouza-pixel27/AgroFlow#executar-localmente)
 
-Projeto de assistente pessoal modular em fase de fundação. O código público já inclui configuração tipada e logs estruturados com redação de segredos; ainda não é um assistente completo pronto para uso.
+### 02 · [Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis)
 
-- [Configuração tipada com Pydantic Settings](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/config.py)
-- [Processamento dos logs estruturados](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/logging.py)
+**Objetivo** — servir de base para um assistente pessoal modular. O repositório está na fase 0: já tem configuração tipada e logs estruturados com redação de segredos, mas ainda não é um assistente completo.
+
+[Ver a configuração com Pydantic Settings](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/config.py) · [Ver a redação de segredos nos logs](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/src/jarvis/logging.py)
+
+---
 
 ## Tecnologias
 
-Java 21, Spring Boot, REST, JWT, PostgreSQL, Flyway, Docker Compose, React e TypeScript. Python 3.12+ é uma tecnologia que estudo e aplico na fundação do Jarvis.
+`Java 21` · `Spring Boot 3.5.12` · `REST/JWT` · `PostgreSQL/Flyway` · `Docker Compose` · `React/TypeScript`
 
-## Contato profissional
+Python 3.12+ é uma tecnologia que estudo e aplico na fundação do Jarvis.
 
-[E-mail acadêmico](mailto:gabriel.r.r.souza@academico.unirv.edu.br) — endereço publicado no [`pyproject.toml` do Jarvis](https://github.com/gabrielrrsouza-pixel27/Jarvis/blob/main/pyproject.toml).
+## Contato
+
+[E-mail acadêmico](mailto:gabriel.r.r.souza@academico.unirv.edu.br)

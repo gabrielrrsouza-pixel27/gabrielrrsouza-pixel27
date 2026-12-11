@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Gabriel Roberto Ribeiro de Souza — Backend Java</title>
+  <desc id="description">Portfólio de desenvolvimento com foco em APIs e regras de negócio.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c23"/>
+      <stop offset="1" stop-color="#071713"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8b978"/>
+      <stop offset="1" stop-color="#99c6a5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <path d="M760 360c76-83 122-176 193-360h247v360z" fill="#16382b" opacity=".7"/>
+  <g fill="none" stroke="#9bc5a4" stroke-width="2" opacity=".2">
+    <path d="M690 360c108-87 162-197 204-360"/>
+    <path d="M754 360c102-88 153-199 192-360"/>
+    <path d="M820 360c95-91 141-201 180-360"/>
+    <path d="M887 360c87-94 130-205 168-360"/>
+    <path d="M956 360c79-98 116-210 154-360"/>
+  </g>
+  <circle cx="1050" cy="112" r="48" fill="none" stroke="#d8b978" stroke-width="2" opacity=".8"/>
+  <circle cx="1050" cy="112" r="62" fill="none" stroke="#d8b978" stroke-width="1" opacity=".3"/>
+  <path d="M1028 112h44M1050 90v44" stroke="#d8b978" stroke-width="2" opacity=".8"/>
+  <rect x="72" y="58" width="7" height="244" rx="3.5" fill="url(#accent)"/>
+  <text x="108" y="91" fill="#a9ccb2" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3">PORTFÓLIO DE DESENVOLVIMENTO</text>
+  <text x="108" y="166" fill="#f3f5ef" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Gabriel Roberto Ribeiro de Souza</text>
+  <text x="108" y="226" fill="#d5e5d9" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="500">Backend Java · APIs · regras de negócio</text>
+  <text x="108" y="278" fill="#a9ccb2" font-family="Segoe UI, Arial, sans-serif" font-size="23">Rio Verde, GO  ·  Engenharia de Software  ·  UniRV</text>
+</svg>
